@@ -1,0 +1,17 @@
+apiVersion : apps / v1
+kind: Pod 
+labeles: 
+name : my-nginx
+app: my-nginx
+namespace: Dev
+spec: 
+   Replicas : 3 
+   selector :
+   Matchlables: 
+   app: my-nginx
+   template:
+
+
+
+
+
