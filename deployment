@@ -10,7 +10,10 @@ spec:
    Matchlables: 
    app: my-nginx
    template:
-
+  spec: 
+    - name : nginx
+      -image: nginx1.24
+      
 
 
 
